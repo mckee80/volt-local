@@ -14,7 +14,8 @@
 - [x] Update pricing to $1,000/month, no setup fee [high] @bl
 - [x] Rewrite homepage and services page for home services, following VOICE.md [high] @bl
 - [x] Rewrite About page [high] @bl
-- [ ] Rewrite contact page, blog index, 404 and blog CTA copy for home services [med] @bl
+- [x] Rewrite contact page @bl
+- [ ] Rewrite blog index, 404 and blog CTA copy for home services [med] @bl
 - [x] Temp Control case study page (the work so far) [high] @bl
 - [ ] Add Temp Control call and ranking results to the case study once there's data and they OK it [med] @both
 - [x] Temp Control page breakdown: AC repair page, old vs new (/results/temp-control/ac-repair/) [high] @bl

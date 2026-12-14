@@ -3,20 +3,6 @@ import BaseLayout from '@/layouts/BaseLayout.astro';
 import { siteConfig } from '@/config/site';
 const base = import.meta.env.BASE_URL;
 const bookHref = `${base}${siteConfig.booking.path.slice(1)}`;
-
-const callPages = [
-  { page: 'Heat pumps', old: 29, now: 98 },
-  { page: 'Home page', old: 35, now: 96 },
-  { page: 'AC repair', old: 41, now: 96 },
-  { page: 'Furnace repair', old: 33, now: 96 },
-  { page: 'Furnace replacement', old: 37, now: 96 },
-  { page: 'AC replacement', old: 39, now: 95 },
-  { page: 'Generators', old: 33, now: 94 },
-  { page: 'Electrical panel upgrades', old: 32, now: 94 },
-  { page: 'Electrical', old: 24, now: 93 },
-  { page: 'EV chargers', old: 33, now: 93 },
-  { page: 'About us', old: 25, now: 92 },
-];
 ---
 
 <BaseLayout>
@@ -65,45 +51,18 @@ const callPages = [
             Temp Control's old site had been run by an agency for three years. I rebuilt it and launched the new one on December 7, 2026.
           </p>
           <p>
-            Google's helpful content guidance lists the questions it uses to judge whether a page was written to help people or just to rank: does it show first-hand experience, is it accurate, would a reader learn something they couldn't get anywhere else. 32 pages were graded against that guidance on a 100-point scale, once on the old site and once on the new one. <strong class="text-brand-dark">The old site averaged 37. The new site averages 83.</strong>
-          </p>
-          <p>
-            The biggest jumps are on the pages people land on when they search for a repair, a replacement, or electrical work, which is where most calls start:
+            32 pages were graded against Google's helpful content guidance on a 100-point scale, once on the old site and once on the new one. <strong class="text-brand-dark">The old site averaged 37. The new site averages 83.</strong>
           </p>
         </div>
-      </div>
-
-      <div class="max-w-3xl mt-8 overflow-x-auto">
-        <table class="w-full text-left border-collapse">
-          <thead>
-            <tr class="border-b-2 border-brand-dark">
-              <th scope="col" class="py-2 pr-4 font-heading">Page</th>
-              <th scope="col" class="py-2 px-4 font-heading text-right">Old site</th>
-              <th scope="col" class="py-2 pl-4 font-heading text-right">New site</th>
-            </tr>
-          </thead>
-          <tbody>
-            {callPages.map((row) => (
-              <tr class="border-b border-slate-200">
-                <td class="py-2 pr-4">{row.page}</td>
-                <td class="py-2 px-4 text-right text-brand-dark-light">{row.old}</td>
-                <td class="py-2 pl-4 text-right font-semibold">{row.now}</td>
-              </tr>
-            ))}
-          </tbody>
-        </table>
-        <p class="text-sm text-brand-dark-light mt-3">
-          One grading pass per page; expect a few points of variation either way. The gap between old and new is the meaningful part. It's too early for call numbers. I'll publish those when there are enough to mean something and Temp Control signs off on them.
-        </p>
-        <p class="mt-6">
-          <a href={`${base}results/temp-control/`} class="text-brand-primary font-semibold underline underline-offset-4 hover:text-brand-primary-dark">Read the Temp Control case study →</a>
-        </p>
       </div>
 
       <div class="max-w-3xl mt-12 text-lg text-brand-dark-light space-y-4">
         <h3 class="text-brand-dark">What the old site was saying</h3>
         <p>
           Besides being generic, the old pages carried claims that were out of date or wrong: a call-tracking number instead of the real line on every page, "family-owned" on about a dozen pages, three different counts of years in business on the home page, a manufacturer partnership, federal tax credits that had ended, and a promotion that had already expired. When a customer calls about an offer that's over, it's the company that takes the hit. All of it is gone.
+        </p>
+        <p>
+          <a href={`${base}results/temp-control/`} class="text-brand-primary font-semibold underline underline-offset-4 hover:text-brand-primary-dark">Read the case study, with the grade for each page →</a>
         </p>
       </div>
     </div>
