@@ -17,7 +17,7 @@
 - [ ] Rewrite contact page, blog index, 404 and blog CTA copy for home services [med] @bl
 - [x] Temp Control case study page (the work so far) [high] @bl
 - [ ] Add Temp Control call and ranking results to the case study once there's data and they OK it [med] @both
-- [ ] Temp Control page breakdown: old vs new page, from the 2026-12-09 grades one-pager [high] @bl
+- [x] Temp Control page breakdown: AC repair page, old vs new (/results/temp-control/ac-repair/) [high] @bl
 - [x] Embed booking calendar on /book/, like Beacon [high] @bl
 - [ ] Set up a Volt Local appointment schedule and swap it into site.ts (using Beacon's for now) [med] @bl
 - [ ] "The math I priced around": what one job is worth vs. $1,000/mo, with real ticket numbers [med] @bl

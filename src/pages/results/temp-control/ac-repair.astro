@@ -1,0 +1,179 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import { siteConfig } from '@/config/site';
+const base = import.meta.env.BASE_URL;
+const bookHref = `${base}${siteConfig.booking.path.slice(1)}`;
+const linkClass = 'text-brand-primary underline underline-offset-4 hover:text-brand-primary-dark';
+
+// Old text: Internet Archive snapshot of tempcontrolac.com/ac-repair-nashville/, 2026-08-13.
+// New text: the live page as published 2026-12-09.
+const moments = [
+  {
+    title: 'The opening',
+    old: 'Looking for Nashville air conditioning repair services? Then, you’ve come to the right place! Regardless of age or brand, your air conditioner is a complex, technical system and like with your other appliances, it can suffer difficulties from time to time.',
+    now: 'When an AC quits in a Nashville summer, the fix can be one small part. We find it, give you a flat-rate price, and fix most problems on the first visit.',
+    why: 'The old opening talks about air conditioners in general. The new one talks to the person whose AC just quit, and answers the three things on their mind: it might be something small, they’ll know the price, and it’s usually one visit.',
+  },
+  {
+    title: 'The price',
+    old: 'Our trained AC technicians … will handle your air conditioning problem quickly and efficiently, and at a reasonable price.',
+    now: '$85 weekday dispatch fee ($150 Saturday). Covers the trip and diagnosis; separate from the repair. Flat-rate. You get the price before any work starts.',
+    why: '“A reasonable price” is a claim. $85 is an answer. It’s the first thing most people want to know before they call, and now they don’t have to call to find out.',
+  },
+  {
+    title: 'What usually breaks',
+    old: 'Here are some of the most common air conditioning problems we see: Frozen evaporator coils. Warm air blowing from air ducts. Loose parts, AC motor failure, or debris in the AC fan …',
+    now: 'The repairs we make most in cooling season are single parts, like capacitors and contactors. … In June 2024 a customer’s system stopped at 11 at night. They called us at 7:30 the next morning, Mark was at the house about two hours later, and replacing a blown capacitor had them cooling again within a few minutes of his arrival.',
+    why: 'The old list could be on any HVAC site. The new section names what actually fails most, explains it in a sentence, and tells a real job with real times. That customer’s Google review is on the same page, in their own words.',
+  },
+  {
+    title: 'Repair or replace',
+    old: 'If it is in your best interest to install a new heat pump or air conditioner system, we offer flexible financing options, too.',
+    now: 'We find the actual problem and weigh every repair option before recommending a new system. Some customers call ready to replace a three-year-old unit because it stopped cooling. If the capacitor died, that’s about a $200 repair, and a new capacitor is the whole job.',
+    why: 'This is what the owner believes and says on the phone: fix it before you replace it. The page says it with a price attached, which is what makes a homeowner believe it.',
+  },
+  {
+    title: 'Refrigerant',
+    old: 'Refrigerant leaks or low refrigerant',
+    now: 'An air conditioner doesn’t use up refrigerant. If it’s low, it’s leaking somewhere, so we find the leak.',
+    why: 'Some homeowners think a system needs refrigerant “topped off” now and then. One sentence corrects that, and tells them what Temp Control will do instead.',
+  },
+  {
+    title: 'Maintenance',
+    old: 'HVAC tune-ups can improve your utility bills, extend the lifespan of your HVAC system, and keep air conditioning system repairs to a minimum.',
+    now: 'Maintenance doesn’t stop every breakdown. Parts still wear out with age, and storms and power surges can damage a unit no matter how well it’s kept up. What a tune-up does is find the parts that are on their way out, so more repairs happen on your schedule in spring instead of on the hottest day in August.',
+    why: 'The old version promises what every maintenance page promises. The new one is honest about what a tune-up can’t do, which makes what it can do easier to believe. The plan’s price is right below it: $130 a year.',
+  },
+  {
+    title: 'Hours',
+    old: 'We proudly offer fast response for air conditioning issues.',
+    now: 'Service calls run Monday to Friday, 7 AM to 4 PM, and Saturday, 8 AM to 4 PM. We don’t run evening or Sunday calls.',
+    why: 'Saying what you don’t do saves an angry call later. A homeowner reading this at 9 PM knows exactly what to expect.',
+  },
+];
+
+const newOnly = [
+  {
+    title: 'What the tech does first',
+    now: 'On a call where the AC runs but won’t cool, the tech starts by asking you when it started and whether you’ve noticed anything change in the last few weeks. Then they check that the thermostat is actually calling for cooling, look at the air filter, and go to the indoor unit to see whether the motors are running.',
+    why: 'Nothing on the old page said what happens when the tech shows up. This comes straight from a senior tech, and it tells the customer what the next hour at their house looks like.',
+  },
+  {
+    title: 'Check these before you call',
+    now: 'Thermostat. Make sure it’s set to Cool and a few degrees below the room temperature. Filter. A clogged filter can choke the airflow enough to stop the cooling. … Past those basics, leave the equipment closed. Inside is high-voltage wiring, and in a furnace, gas and flame.',
+    why: 'A company telling you how you might not need them. It costs the occasional service call and earns the trust that brings the next one.',
+  },
+  {
+    title: 'Who stands behind it',
+    now: 'Reviewed by the co-owner. Last updated December 9, 2026.',
+    why: 'An owner and a date. Customers, Google and AI tools all look for who is accountable for a page and whether it’s current.',
+  },
+];
+---
+
+<BaseLayout
+  title="Temp Control's AC Repair Page, Old vs. New"
+  description="Temp Control's AC repair page, section by section: what the old page said, what the new page says, and why the difference matters to homeowners and to search."
+  breadcrumbs={[
+    { name: 'Temp Control case study', url: '/results/temp-control/' },
+    { name: 'AC repair page, old vs. new', url: '/results/temp-control/ac-repair/' },
+  ]}
+>
+  <section class="pt-32 pb-12 md:pt-40 md:pb-16 bg-surface-alt">
+    <div class="container-max">
+      <div class="max-w-3xl">
+        <span class="section-label">Inside the work</span>
+        <h1 class="mb-6">One page, old vs. new.</h1>
+        <div class="text-lg md:text-xl text-brand-dark-light leading-relaxed space-y-4">
+          <p>
+            Temp Control's AC repair page is one of the pages that brings in calls. Graded against Google's helpful content guidance, the old one scored 41 out of 100. The new one scores 96.
+          </p>
+          <p>
+            Here it is section by section: what the old page said, what the new one says, and why the difference matters to a homeowner with a warm house.
+          </p>
+        </div>
+        <p class="text-sm text-brand-dark-light mt-6">
+          Old text from the <a href="https://web.archive.org/web/20260813003516/https://tempcontrolac.com/ac-repair-nashville/" target="_blank" rel="noopener noreferrer" class={linkClass}>Internet Archive's copy from August 2026</a>. New text from the <a href="https://tempcontrolac.com/ac-repair-nashville/" target="_blank" rel="noopener noreferrer" class={linkClass}>live page</a>. Excerpts are shortened where marked.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-padding">
+    <div class="container-max">
+      <div class="max-w-5xl space-y-16">
+        {moments.map((m) => (
+          <article>
+            <h2 class="text-2xl md:text-3xl mb-6">{m.title}</h2>
+            <div class="grid md:grid-cols-2 gap-4 mb-4">
+              <figure class="bg-white border border-slate-200 rounded-xl p-6">
+                <figcaption class="text-xs font-semibold uppercase tracking-widest text-brand-dark-light mb-3">Old page</figcaption>
+                <blockquote class="text-brand-dark-light leading-relaxed">{m.old}</blockquote>
+              </figure>
+              <figure class="bg-white border-2 border-brand-accent rounded-xl p-6">
+                <figcaption class="text-xs font-semibold uppercase tracking-widest text-brand-accent-dark mb-3">New page</figcaption>
+                <blockquote class="text-brand-dark leading-relaxed">{m.now}</blockquote>
+              </figure>
+            </div>
+            <p class="text-lg text-brand-dark-light leading-relaxed max-w-3xl">
+              <strong class="text-brand-dark">Why it matters.</strong> {m.why}
+            </p>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section-padding bg-surface-alt">
+    <div class="container-max">
+      <div class="max-w-3xl mb-10">
+        <h2 class="section-title">What the old page didn't have at all</h2>
+      </div>
+      <div class="max-w-3xl space-y-12">
+        {newOnly.map((m) => (
+          <article>
+            <h3 class="text-xl mb-4">{m.title}</h3>
+            <figure class="bg-white border-2 border-brand-accent rounded-xl p-6 mb-4">
+              <figcaption class="text-xs font-semibold uppercase tracking-widest text-brand-accent-dark mb-3">New page</figcaption>
+              <blockquote class="text-brand-dark leading-relaxed">{m.now}</blockquote>
+            </figure>
+            <p class="text-lg text-brand-dark-light leading-relaxed">
+              <strong class="text-brand-dark">Why it matters.</strong> {m.why}
+            </p>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section-padding">
+    <div class="container-max">
+      <div class="max-w-3xl text-lg text-brand-dark-light leading-relaxed space-y-4">
+        <h2 class="text-brand-dark">Where it came from</h2>
+        <p>
+          None of the new material was invented. The capacitor story, what the tech checks first, the refrigerant point, the hours and the prices came from calls with the owner and a senior tech and from a customer's own review, and the owners approved the page before it went live. The writing is mine. The knowledge is theirs.
+        </p>
+        <p>
+          Every company has this material. It's in how you explain the job to customers every day.
+        </p>
+        <p>
+          <a href={`${base}results/temp-control/`} class={linkClass}>Back to the Temp Control case study</a>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-padding pt-0">
+    <div class="container-max">
+      <div class="cta-section max-w-4xl mx-auto">
+        <h3 class="text-2xl md:text-3xl">Let's talk about your company.</h3>
+        <p class="text-lg max-w-xl mx-auto">
+          Twenty minutes, free. We'll look at where you show up today and whether I can help.
+        </p>
+        <a href={bookHref} class="btn btn-primary">
+          Book a free consultation
+        </a>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
