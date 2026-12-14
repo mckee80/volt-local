@@ -7,8 +7,7 @@ import tailwindcss from '@tailwindcss/vite';
 
 // https://astro.build/config
 export default defineConfig({
-  site: 'https://mckee80.github.io',
-  base: '/volt-local/',
+  site: 'https://volt-local.com',
   output: 'static',
   compressHTML: true,
   integrations: [mdx(), sitemap()],

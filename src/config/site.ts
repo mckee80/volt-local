@@ -111,7 +111,7 @@ export const siteConfig = {
     {
       name: 'Custom Website Build',
       description:
-        'A fast, modern website built for your trades business — with SEO baked in from day one. Every site gets a unique design and content that reflects what you do and where you do it. Your site, your code, yours to keep.',
+        'A fast, modern website built for your trades business. Every site gets a unique design and content that reflects what you do and where you do it. Your site, your code, yours to keep.',
       icon: 'code',
     },
     {
