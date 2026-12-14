@@ -34,16 +34,16 @@ const callPages = [
       <div class="max-w-2xl">
         <span class="section-label text-brand-accent">Websites and local search for home services companies</span>
         <h1 class="mb-6 text-white">
-          Your website should say what your techs say at the kitchen table.
+          Your website should sound like your best tech.
         </h1>
         <p class="text-lg text-white/85 mb-8 max-w-xl">
-          Google and AI tools are getting better at skipping pages that say what every other company says. I build your site from what you and your crew already tell customers: what usually goes wrong, what it costs, and when a repair makes more sense than a replacement.
+          Google and AI tools skip pages that say what every other company says. I build yours from what your crew already tells customers.
         </p>
         <div class="flex flex-wrap items-center gap-x-6 gap-y-4 mb-8">
           <a href={bookHref} class="btn btn-primary btn-lg">
             Book a free consultation
           </a>
-          <a href="#temp-control" class="text-white font-semibold underline underline-offset-4 hover:text-brand-accent-light">
+          <a href={`${base}results/temp-control/`} class="text-white font-semibold underline underline-offset-4 hover:text-brand-accent-light">
             See what it did for Temp Control
           </a>
         </div>
@@ -94,6 +94,9 @@ const callPages = [
         </table>
         <p class="text-sm text-brand-dark-light mt-3">
           One grading pass per page; expect a few points of variation either way. The gap between old and new is the meaningful part. It's too early for call numbers. I'll publish those when there are enough to mean something and Temp Control signs off on them.
+        </p>
+        <p class="mt-6">
+          <a href={`${base}results/temp-control/`} class="text-brand-primary font-semibold underline underline-offset-4 hover:text-brand-primary-dark">Read the Temp Control case study →</a>
         </p>
       </div>
 

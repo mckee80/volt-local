@@ -1,0 +1,193 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import { siteConfig } from '@/config/site';
+const base = import.meta.env.BASE_URL;
+const bookHref = `${base}${siteConfig.booking.path.slice(1)}`;
+
+const callPages = [
+  { page: 'Heat pumps', old: 29, now: 98 },
+  { page: 'Home page', old: 35, now: 96 },
+  { page: 'AC repair', old: 41, now: 96 },
+  { page: 'Furnace repair', old: 33, now: 96 },
+  { page: 'Furnace replacement', old: 37, now: 96 },
+  { page: 'AC replacement', old: 39, now: 95 },
+  { page: 'Generators', old: 33, now: 94 },
+  { page: 'Electrical panel upgrades', old: 32, now: 94 },
+  { page: 'Electrical', old: 24, now: 93 },
+  { page: 'EV chargers', old: 33, now: 93 },
+  { page: 'About us', old: 25, now: 92 },
+];
+
+const linkClass = 'text-brand-primary underline underline-offset-4 hover:text-brand-primary-dark';
+---
+
+<BaseLayout
+  title="Temp Control Case Study"
+  description="How Temp Control, an HVAC and electrical company in Nashville, got a new website built from what its owner and techs tell customers, and a cleaned-up Google Business Profile."
+  breadcrumbs={[{ name: 'Temp Control case study', url: '/results/temp-control/' }]}
+>
+  <!-- Hero -->
+  <section class="pt-32 pb-12 md:pt-40 md:pb-16 bg-surface-alt">
+    <div class="container-max">
+      <div class="max-w-3xl">
+        <span class="section-label">Case study</span>
+        <h1 class="mb-6">Temp Control: HVAC and electrical, Nashville.</h1>
+        <p class="text-lg md:text-xl text-brand-dark-light leading-relaxed">
+          An established company with a crew that knows its work, and a website that didn't say any of it. Here's what changed, and what we don't know yet.
+        </p>
+      </div>
+
+      <dl class="max-w-3xl mt-10 grid grid-cols-2 sm:grid-cols-4 gap-6 border-t border-slate-300 pt-6">
+        <div>
+          <dt class="text-xs font-semibold uppercase tracking-widest text-brand-dark-light">Launched</dt>
+          <dd class="font-heading text-2xl font-bold mt-1">Dec 7, 2026</dd>
+        </div>
+        <div>
+          <dt class="text-xs font-semibold uppercase tracking-widest text-brand-dark-light">Pages approved</dt>
+          <dd class="font-heading text-2xl font-bold mt-1">38 of 38</dd>
+        </div>
+        <div>
+          <dt class="text-xs font-semibold uppercase tracking-widest text-brand-dark-light">Old addresses kept</dt>
+          <dd class="font-heading text-2xl font-bold mt-1">73 of 73</dd>
+        </div>
+        <div>
+          <dt class="text-xs font-semibold uppercase tracking-widest text-brand-dark-light">Content grade</dt>
+          <dd class="font-heading text-2xl font-bold mt-1">37 → 83</dd>
+        </div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- Where they started -->
+  <section class="section-padding">
+    <div class="container-max">
+      <div class="max-w-3xl space-y-6 text-lg text-brand-dark-light leading-relaxed">
+        <h2 class="text-brand-dark">Where they started</h2>
+        <p>
+          Temp Control does heating, cooling, electrical work and generators across Nashville and the towns around it. Its website had been run by an agency for three years. The pages read like every other HVAC site, and some of what they said wasn't true anymore: a call-tracking number instead of the real line on every page, "family-owned" on about a dozen pages, three different counts of years in business on the home page, federal tax credits that had ended, and a promotion that had already expired.
+        </p>
+        <p>
+          The Google Business Profile had the same problem. It listed services Temp Control doesn't offer, like water heaters, duct cleaning and emergency repair, and Google uses that list to decide which searches to show a company for. Meanwhile electrical work, one of the things the owners most want to grow, wasn't on it at all. Temp Control didn't show up in Google Maps for electrician searches.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- How the site was built -->
+  <section class="section-padding bg-surface-alt">
+    <div class="container-max">
+      <div class="max-w-3xl space-y-6 text-lg text-brand-dark-light leading-relaxed">
+        <h2 class="text-brand-dark">How the new site was built</h2>
+        <p>
+          It started with calls: the owner, a senior tech, and the licensed electrician Temp Control works with. Those calls became a short guide to how the company talks and what it believes, like fixing a system before replacing it and giving a price before any work starts. Every page was written from that guide and from the specifics in the calls.
+        </p>
+        <p>
+          The specifics are what make the pages worth reading. What the tech checks first on a no-heat call. The $200 capacitor that didn't need a new system. Why outdoor package units rust out. How long a panel upgrade really takes. When a portable generator and an interlock are enough instead of a whole-home generator. None of that can be lifted from another company's website.
+        </p>
+        <p>
+          The owners reviewed every page before launch, and nothing went live that they hadn't approved.
+        </p>
+        <p>
+          <a href="https://tempcontrolac.com/ac-repair-nashville/" target="_blank" rel="noopener noreferrer" class={linkClass}>See the AC repair page on Temp Control's site ↗</a>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Grades -->
+  <section class="section-padding">
+    <div class="container-max">
+      <div class="max-w-3xl space-y-6 text-lg text-brand-dark-light leading-relaxed">
+        <h2 class="text-brand-dark">Old pages vs. new, graded</h2>
+        <p>
+          Google's helpful content guidance lists the questions it uses to judge whether a page was written to help people or just to rank: does it show first-hand experience, is it accurate, would a reader learn something they couldn't get anywhere else. 32 pages were graded against that guidance on a 100-point scale, once on the old site and once on the new one. Every old page scored an F. <strong class="text-brand-dark">The old site averaged 37. The new site averages 83.</strong>
+        </p>
+        <p>
+          The pages people land on when they search for a repair, a replacement or electrical work, where most calls start, average 95, up from 33:
+        </p>
+      </div>
+
+      <div class="max-w-3xl mt-8 overflow-x-auto">
+        <table class="w-full text-left border-collapse">
+          <thead>
+            <tr class="border-b-2 border-brand-dark">
+              <th scope="col" class="py-2 pr-4 font-heading">Page</th>
+              <th scope="col" class="py-2 px-4 font-heading text-right">Old site</th>
+              <th scope="col" class="py-2 pl-4 font-heading text-right">New site</th>
+            </tr>
+          </thead>
+          <tbody>
+            {callPages.map((row) => (
+              <tr class="border-b border-slate-200">
+                <td class="py-2 pr-4">{row.page}</td>
+                <td class="py-2 px-4 text-right text-brand-dark-light">{row.old}</td>
+                <td class="py-2 pl-4 text-right font-semibold">{row.now}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+        <p class="text-sm text-brand-dark-light mt-3">
+          One grading pass per page; expect a few points of variation either way. The gap between old and new is the meaningful part.
+        </p>
+      </div>
+
+      <div class="max-w-3xl mt-10 text-lg text-brand-dark-light leading-relaxed">
+        <p>
+          Not every page is there yet. Launch went to the pages where calls start. A few, like commercial maintenance and the service area page, got the accuracy fixes but still carry some of the old generic wording, and they'll come up over the next couple of months the same way: a few real stories and details from the crew.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Launch and listings -->
+  <section class="section-padding bg-surface-alt">
+    <div class="container-max">
+      <div class="max-w-3xl space-y-6 text-lg text-brand-dark-light leading-relaxed">
+        <h2 class="text-brand-dark">Launch day, and the listings</h2>
+        <p>
+          A new site can lose years of search history if the old addresses break. All 73 addresses from the old site were checked on launch day: pages that still exist load directly, and merged or removed pages forward to the closest match. Analytics now runs under Temp Control's own account, and the site uses one phone number, theirs.
+        </p>
+        <p>
+          On the Business Profile, 19 services Temp Control doesn't offer came off, and the electrical services and an Electrician category went on. The changes went in steps a few days apart, because large changes all at once can send a profile into Google's re-review. The phone number and address are being corrected on the directories that have them wrong, starting with the ones customers use most.
+        </p>
+        <p>
+          While mapping where Temp Control showed up, I also found sixteen fake HVAC listings in its area: made-up names, no real business at the address. Together they held about one in ten of the top three Google Maps spots for "ac repair" across the area I scanned. I reported them to Google. As of December 9, twelve are gone, and the rest are reported or scheduled to be.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- What this doesn't show -->
+  <section class="section-padding">
+    <div class="container-max">
+      <div class="max-w-3xl">
+        <div class="border-l-4 border-brand-accent bg-white p-6 md:p-8 rounded-r-xl">
+          <h2 class="text-2xl text-brand-dark mb-4">What this doesn't show yet</h2>
+          <div class="space-y-4 text-lg text-brand-dark-light leading-relaxed">
+            <p>
+              Whether it's bringing in more calls. The site went live on December 7, 2026, and search takes months to catch up with a new site. The grades measure the content, not the results.
+            </p>
+            <p>
+              The first map comparison against the December baseline comes in January. I'll add call and ranking numbers here when there's enough data to mean something and Temp Control signs off on them.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section-padding pt-0">
+    <div class="container-max">
+      <div class="cta-section max-w-4xl mx-auto">
+        <h3 class="text-2xl md:text-3xl">Let's talk about your company.</h3>
+        <p class="text-lg max-w-xl mx-auto">
+          Twenty minutes, free. We'll look at where you show up today and whether I can help.
+        </p>
+        <a href={bookHref} class="btn btn-primary">
+          Book a free consultation
+        </a>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

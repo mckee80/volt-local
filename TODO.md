@@ -15,7 +15,8 @@
 - [x] Rewrite homepage and services page for home services, following VOICE.md [high] @bl
 - [x] Rewrite About page [high] @bl
 - [ ] Rewrite contact page, blog index, 404 and blog CTA copy for home services [med] @bl
-- [ ] Temp Control case study page (the work so far; results once there's data) [high] @bl
+- [x] Temp Control case study page (the work so far) [high] @bl
+- [ ] Add Temp Control call and ranking results to the case study once there's data and they OK it [med] @both
 - [ ] Temp Control page breakdown: old vs new page, from the 2026-12-09 grades one-pager [high] @bl
 - [x] Embed booking calendar on /book/, like Beacon [high] @bl
 - [ ] Set up a Volt Local appointment schedule and swap it into site.ts (using Beacon's for now) [med] @bl

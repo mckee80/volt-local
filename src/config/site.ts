@@ -68,6 +68,7 @@ export const siteConfig = {
     main: [
       { name: 'About', href: '/about/' },
       { name: 'Services', href: '/services/' },
+      { name: 'Results', href: '/results/temp-control/' },
       { name: 'Blog', href: '/blog/' },
       { name: 'Contact', href: '/contact/' },
     ],
@@ -75,6 +76,7 @@ export const siteConfig = {
       quickLinks: [
         { name: 'About', href: '/about/' },
         { name: 'Services', href: '/services/' },
+        { name: 'Results', href: '/results/temp-control/' },
         { name: 'Blog', href: '/blog/' },
         { name: 'Contact', href: '/contact/' },
       ],
