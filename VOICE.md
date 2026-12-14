@@ -50,6 +50,8 @@ Temp Control is the working example: calls with the owner (David) and a senior t
 - **Rising Tide Timber Frames**: in progress, not launched. Don't show it until it's live and Sean OKs it.
 - **Beacon Local results (AG Physical Therapy)**: different niche. Don't borrow them for Volt.
 
+**Keep Volt and Beacon separate.** Never mention Beacon Local, or the physical therapy work, on the Volt site. Temp Control is moving from Beacon to Volt.
+
 ## Pricing language
 
 - $1,000 a month, displayed openly.

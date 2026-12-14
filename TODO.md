@@ -13,7 +13,7 @@
 - [ ] Update site.ts tagline, descriptions, SEO keywords for home services [high] @bl
 - [x] Update pricing to $1,000/month, no setup fee [high] @bl
 - [x] Rewrite homepage and services page for home services, following VOICE.md [high] @bl
-- [ ] Rewrite About page (still trades framing, "price that makes sense", agency digs) [high] @bl
+- [x] Rewrite About page [high] @bl
 - [ ] Rewrite contact page, blog index, 404 and blog CTA copy for home services [med] @bl
 - [ ] Temp Control case study page (the work so far; results once there's data) [high] @bl
 - [ ] Temp Control page breakdown: old vs new page, from the 2026-12-09 grades one-pager [high] @bl
