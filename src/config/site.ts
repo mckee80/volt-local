@@ -2,9 +2,9 @@ export const siteConfig = {
   // Basic info
   name: 'Volt Local',
   shortName: 'Volt Local',
-  tagline: 'Websites, SEO & GBP for Trades Businesses',
+  tagline: 'Websites and local search for home services companies, built from what you already tell customers.',
   description:
-    'Custom websites, local SEO, and Google Business Profile management for trades businesses — personal service at a price that makes sense for small operators.',
+    'Websites, local SEO, and Google Business Profile management for home services companies. $1,000 a month, no setup fee, no contract.',
 
   // URLs
   url: 'https://volt-local.com',
@@ -15,7 +15,16 @@ export const siteConfig = {
     email: 'sean@volt-local.com',
   },
 
-  // Owner info (used in schema.org structured data only — not displayed on site)
+  // Booking
+  booking: {
+    // On-site page all "book a consultation" CTAs point to
+    path: '/book/',
+    // Google Calendar appointment schedule embed (Beacon Local's schedule for now)
+    embedUrl:
+      'https://calendar.google.com/calendar/appointments/schedules/AcZssZ3Xr4Sq3uLkVR35FtBAYB-WaorQ350QeNLEWTkRf9bLfm8KcutKIGNfHGpcA0fXnfvAXZfX94DM?gv=true',
+  },
+
+  // Owner info (used in schema.org structured data only, not displayed on site)
   owner: {
     name: 'Sean McKee',
     title: 'Founder, Volt Local',
@@ -38,20 +47,18 @@ export const siteConfig = {
   // SEO defaults
   seo: {
     titleTemplate: '%s | Volt Local',
-    defaultTitle: 'Volt Local | Websites, SEO & GBP for Trades Businesses',
+    defaultTitle: 'Volt Local | Websites and Local Search for Home Services Companies',
     defaultDescription:
-      'Custom websites, local SEO, and Google Business Profile management for trades businesses — personal service at a price that makes sense for small operators.',
+      'Websites, local SEO, and Google Business Profile management for home services companies, built from what you already tell customers. $1,000 a month, no setup fee, no contract.',
     defaultImage: '/images/og-image.jpg',
     keywords: [
-      'HVAC website design',
+      'home services website design',
+      'HVAC website',
       'plumber website',
       'electrician SEO',
-      'trades business website',
+      'contractor website',
       'local SEO for contractors',
-      'Google Business Profile for HVAC',
-      'plumbing company SEO',
-      'contractor website builder',
-      'trades marketing',
+      'Google Business Profile management',
       'Volt Local',
     ],
   },
@@ -76,32 +83,19 @@ export const siteConfig = {
 
   // Pricing
   pricing: {
-    setup: {
-      price: '$1,500',
-      label: 'one-time',
-      name: 'Website Build',
-      description: 'A custom, SEO-optimized website built for your trades business. Your site, your code — yours to keep.',
-      features: [
-        'Custom design for your trade and service area',
-        'SEO-ready from day one',
-        'Near-perfect Lighthouse scores',
-        'Schema markup and semantic HTML',
-        'Mobile-responsive',
-        'You own the code — no lock-in',
-      ],
-    },
     monthly: {
-      price: '$400',
+      price: '$1,000',
       label: '/month',
-      name: 'SEO & GBP Management',
-      description: 'Ongoing SEO and Google Business Profile management. No contracts — cancel anytime.',
+      name: 'Website and local search',
+      description: 'One price for everything below. No setup fee, no contract, and the website is yours to keep.',
       features: [
-        'Monthly SEO review and optimization',
-        'Google Business Profile management',
-        'Monthly blog post targeting local search terms',
-        'Weekly Google Business Profile updates',
-        'Monthly performance report',
-        'Direct access — no call centers, no ticket queues',
+        'A custom website for your company, built in code, hosted and kept up to date',
+        'Service pages and posts built from what you and your techs tell customers',
+        'Weekly Google Business Profile posts and upkeep',
+        'Local rankings and your listings across the web, checked every month',
+        'A plain-English report every month',
+        'Direct access to me, no account managers',
+        'Your website, your code, yours to keep',
       ],
     },
   },
@@ -109,22 +103,29 @@ export const siteConfig = {
   // Services
   services: [
     {
-      name: 'Custom Website Build',
+      name: 'Custom website',
       description:
-        'A fast, modern website built for your trades business. Every site gets a unique design and content that reflects what you do and where you do it. Your site, your code, yours to keep.',
-      icon: 'code',
+        'A fast site built in code for your company, not a template with your logo dropped in. Hosting, security, and updates are included. The code and content are yours.',
     },
     {
-      name: 'Local SEO',
+      name: 'Content from what you already tell customers',
       description:
-        'Citation cleanup, local rank tracking, technical optimization, and content that targets what your customers actually search for. Monthly blog posts, service pages, and a plain-English report showing what\'s working.',
-      icon: 'search',
+        'Service pages and posts built from calls and voice notes with you and your techs: what usually breaks, what it costs, when a repair makes more sense than a replacement. You review everything before it goes live.',
     },
     {
-      name: 'Google Business Profile Management',
+      name: 'Google Business Profile',
       description:
-        'Your GBP is often the first thing customers see. I optimize your listing, post weekly updates, manage reviews, and make sure your profile works as hard as you do.',
-      icon: 'map',
+        'Weekly posts, accurate services and hours, and help keeping photos and reviews coming in. The profile and the website get checked against each other so they say the same thing.',
+    },
+    {
+      name: 'Local SEO and listings',
+      description:
+        'Where you show up on the map across your service area, how your pages do in Google, and whether directories and AI tools have your details right.',
+    },
+    {
+      name: 'Monthly report',
+      description:
+        'What changed, what it did, and what comes next, in plain English. No dashboard to log into.',
     },
   ],
 };

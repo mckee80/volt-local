@@ -1,0 +1,38 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import { siteConfig } from '@/config/site';
+---
+
+<BaseLayout
+  title="Book a Free Consultation"
+  description="Pick a time for a free 20-minute call about getting your home services company found online. No obligation."
+  breadcrumbs={[{ name: 'Book a Consultation', url: '/book/' }]}
+>
+  <section class="pt-32 pb-16 md:pt-40 md:pb-24">
+    <div class="container-max">
+      <div class="max-w-3xl mb-10">
+        <span class="section-label">Book a consultation</span>
+        <h1 class="mb-6">Pick a time that works.</h1>
+        <p class="text-lg md:text-xl text-brand-dark-light leading-relaxed">
+          A free 20-minute call, no obligation. We'll look at where your company shows up online today and whether I can help. Choose a slot below and you're set.
+        </p>
+      </div>
+
+      <div class="max-w-3xl bg-white rounded-xl border border-slate-200 p-2 sm:p-4">
+        <iframe
+          src={siteConfig.booking.embedUrl}
+          style="border: 0"
+          width="100%"
+          height="600"
+          frameborder="0"
+          title="Book a free consultation"
+          loading="lazy"
+        ></iframe>
+      </div>
+
+      <p class="text-brand-dark-light mt-8">
+        Prefer to ask a question first? <a href={`${import.meta.env.BASE_URL}contact/`} class="text-brand-primary underline">Send me a message</a> instead.
+      </p>
+    </div>
+  </section>
+</BaseLayout>

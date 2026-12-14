@@ -2,6 +2,8 @@
 
 Marketing site for Volt Local, Sean's local SEO agency for **home services** businesses (sibling to Beacon Local, which serves pelvic floor PT). Agency copy rules from the global CLAUDE.md apply: no em dashes, no banned agency phrases or hype words.
 
+**Read `VOICE.md` before writing any copy.** It holds the positioning, pricing, proof and word rules. Proof comes from Temp Control (`c:\source\tempcontrol-astro`, nameable). Beacon Local (`c:\source\beacon-local`) is the reference for structure and patterns.
+
 Home services is not YMYL. The healthcare content bar doesn't apply, but generic copy is still the thing to avoid: "could this sentence be lifted onto a competitor agency's site?"
 
 ## Stack

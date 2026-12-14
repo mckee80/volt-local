@@ -9,5 +9,16 @@
 - [ ] Review npm audit warnings (5 moderate, via @astrojs/mdx) [low] @bl
 
 ## Content
-- [ ] Rewrite site copy for home services vertical [high] @bl
+- [ ] Rewrite site copy for home services vertical, following VOICE.md [high] @bl
 - [ ] Update site.ts tagline, descriptions, SEO keywords for home services [high] @bl
+- [x] Update pricing to $1,000/month, no setup fee [high] @bl
+- [x] Rewrite homepage and services page for home services, following VOICE.md [high] @bl
+- [ ] Rewrite About page (still trades framing, "price that makes sense", agency digs) [high] @bl
+- [ ] Rewrite contact page, blog index, 404 and blog CTA copy for home services [med] @bl
+- [ ] Temp Control case study page (the work so far; results once there's data) [high] @bl
+- [ ] Temp Control page breakdown: old vs new page, from the 2026-12-09 grades one-pager [high] @bl
+- [x] Embed booking calendar on /book/, like Beacon [high] @bl
+- [ ] Set up a Volt Local appointment schedule and swap it into site.ts (using Beacon's for now) [med] @bl
+- [ ] "The math I priced around": what one job is worth vs. $1,000/mo, with real ticket numbers [med] @bl
+- [ ] Free site analysis offer as a second CTA [med] @bl
+- [ ] Replace card-grid layouts with an editorial layout like Beacon's Dec 2026 redesign [med] @bl

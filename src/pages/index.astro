@@ -2,10 +2,25 @@
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import { siteConfig } from '@/config/site';
 const base = import.meta.env.BASE_URL;
+const bookHref = `${base}${siteConfig.booking.path.slice(1)}`;
+
+const callPages = [
+  { page: 'Heat pumps', old: 29, now: 98 },
+  { page: 'Home page', old: 35, now: 96 },
+  { page: 'AC repair', old: 41, now: 96 },
+  { page: 'Furnace repair', old: 33, now: 96 },
+  { page: 'Furnace replacement', old: 37, now: 96 },
+  { page: 'AC replacement', old: 39, now: 95 },
+  { page: 'Generators', old: 33, now: 94 },
+  { page: 'Electrical panel upgrades', old: 32, now: 94 },
+  { page: 'Electrical', old: 24, now: 93 },
+  { page: 'EV chargers', old: 33, now: 93 },
+  { page: 'About us', old: 25, now: 92 },
+];
 ---
 
 <BaseLayout>
-  <!-- Hero Section -->
+  <!-- Hero -->
   <section class="relative overflow-hidden min-h-[80vh] flex items-center pt-16">
     <div class="absolute inset-0">
       <img
@@ -13,145 +28,194 @@ const base = import.meta.env.BASE_URL;
         alt=""
         class="w-full h-full object-cover"
       />
-      <div class="absolute inset-0 bg-brand-dark/70"></div>
+      <div class="absolute inset-0 bg-brand-dark/75"></div>
     </div>
     <div class="container-max relative z-10 py-20">
       <div class="max-w-2xl">
-        <span class="section-label text-brand-accent">Websites, SEO & GBP for Trades Businesses</span>
+        <span class="section-label text-brand-accent">Websites and local search for home services companies</span>
         <h1 class="mb-6 text-white">
-          Personal Service. Small Operator Price.
+          Your website should say what your techs say at the kitchen table.
         </h1>
-        <p class="text-lg text-white/80 mb-8 max-w-xl">
-          Websites, SEO, and Google Business Profile management for HVAC, plumbing, electrical, and other trades businesses.
+        <p class="text-lg text-white/85 mb-8 max-w-xl">
+          Google and AI tools are getting better at skipping pages that say what every other company says. I build your site from what you and your crew already tell customers: what usually goes wrong, what it costs, and when a repair makes more sense than a replacement.
         </p>
-        <div class="flex flex-wrap gap-4">
-          <a href={`${base}contact/`} class="btn btn-primary btn-lg">
-            Get a Free Consultation
+        <div class="flex flex-wrap items-center gap-x-6 gap-y-4 mb-8">
+          <a href={bookHref} class="btn btn-primary btn-lg">
+            Book a free consultation
           </a>
-          <a href={`${base}services/`} class="btn bg-transparent text-white border-white hover:bg-white hover:text-brand-primary btn-lg">
-            See How It Works
+          <a href="#temp-control" class="text-white font-semibold underline underline-offset-4 hover:text-brand-accent-light">
+            See what it did for Temp Control
           </a>
         </div>
+        <p class="text-white font-semibold">
+          $1,000 a month. No setup fee. No contract.
+        </p>
       </div>
     </div>
   </section>
 
-  <!-- Services Overview -->
-  <section class="section-padding bg-surface-alt" id="services">
+  <!-- Temp Control proof -->
+  <section class="section-padding" id="temp-control">
     <div class="container-max">
-      <div class="text-center mb-12 max-w-2xl mx-auto">
-        <span class="section-label">What I Do</span>
-        <h2 class="section-title">Three Things. Done Right.</h2>
-        <p class="section-description">
-          Websites, SEO, and Google Business Profile management. I don't do social media. I don't run ads. I focus on what actually moves the needle for trades businesses.
+      <div class="max-w-3xl">
+        <span class="section-label">Recent work</span>
+        <h2 class="section-title">Temp Control: HVAC and electrical, Nashville.</h2>
+        <div class="text-lg text-brand-dark-light space-y-4">
+          <p>
+            Temp Control's old site had been run by an agency for three years. I rebuilt it and launched the new one on December 7, 2026.
+          </p>
+          <p>
+            Google's helpful content guidance lists the questions it uses to judge whether a page was written to help people or just to rank: does it show first-hand experience, is it accurate, would a reader learn something they couldn't get anywhere else. 32 pages were graded against that guidance on a 100-point scale, once on the old site and once on the new one. <strong class="text-brand-dark">The old site averaged 37. The new site averages 83.</strong>
+          </p>
+          <p>
+            The biggest jumps are on the pages people land on when they search for a repair, a replacement, or electrical work, which is where most calls start:
+          </p>
+        </div>
+      </div>
+
+      <div class="max-w-3xl mt-8 overflow-x-auto">
+        <table class="w-full text-left border-collapse">
+          <thead>
+            <tr class="border-b-2 border-brand-dark">
+              <th scope="col" class="py-2 pr-4 font-heading">Page</th>
+              <th scope="col" class="py-2 px-4 font-heading text-right">Old site</th>
+              <th scope="col" class="py-2 pl-4 font-heading text-right">New site</th>
+            </tr>
+          </thead>
+          <tbody>
+            {callPages.map((row) => (
+              <tr class="border-b border-slate-200">
+                <td class="py-2 pr-4">{row.page}</td>
+                <td class="py-2 px-4 text-right text-brand-dark-light">{row.old}</td>
+                <td class="py-2 pl-4 text-right font-semibold">{row.now}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+        <p class="text-sm text-brand-dark-light mt-3">
+          One grading pass per page; expect a few points of variation either way. The gap between old and new is the meaningful part. It's too early for call numbers. I'll publish those when there are enough to mean something and Temp Control signs off on them.
         </p>
       </div>
 
-      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
-        {siteConfig.services.map((service) => (
-          <div class="service-card">
-            <div class="service-icon">
-              {service.icon === 'search' && (
-                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
-                </svg>
-              )}
-              {service.icon === 'code' && (
-                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" />
-                </svg>
-              )}
-              {service.icon === 'map' && (
-                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
-                </svg>
-              )}
-            </div>
-            <h3>{service.name}</h3>
-            <p>{service.description}</p>
-          </div>
-        ))}
-      </div>
-
-      <div class="text-center mt-12">
-        <a href={`${base}services/`} class="btn btn-outline">
-          Learn More About Services
-        </a>
+      <div class="max-w-3xl mt-12 text-lg text-brand-dark-light space-y-4">
+        <h3 class="text-brand-dark">What the old site was saying</h3>
+        <p>
+          Besides being generic, the old pages carried claims that were out of date or wrong: a call-tracking number instead of the real line on every page, "family-owned" on about a dozen pages, three different counts of years in business on the home page, a manufacturer partnership, federal tax credits that had ended, and a promotion that had already expired. When a customer calls about an offer that's over, it's the company that takes the hit. All of it is gone.
+        </p>
       </div>
     </div>
   </section>
 
-  <!-- Why Volt Local -->
+  <!-- Generic vs real -->
+  <section class="section-padding bg-surface-alt">
+    <div class="container-max">
+      <div class="max-w-3xl mb-10">
+        <span class="section-label">What that looks like on a page</span>
+        <h2 class="section-title">The difference is easy to see.</h2>
+        <p class="section-description">
+          Two paragraphs about AC repair. One could sit on any HVAC company's website. The other could only have come from one company.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-8 max-w-5xl">
+        <figure class="bg-white p-8 rounded-2xl border border-slate-200">
+          <figcaption class="text-xs font-semibold uppercase tracking-widest text-brand-dark-light mb-4">A typical generic page</figcaption>
+          <blockquote class="text-brand-dark-light">
+            <p>
+              When your air conditioner breaks down, you need fast, reliable service from experienced professionals. Our certified technicians repair all makes and models and will have your home comfortable again in no time.
+            </p>
+          </blockquote>
+          <p class="text-sm text-brand-dark-light mt-4">
+            Written for this comparison. Some version of it is on thousands of sites.
+          </p>
+        </figure>
+
+        <figure class="bg-white p-8 rounded-2xl border-2 border-brand-accent">
+          <figcaption class="text-xs font-semibold uppercase tracking-widest text-brand-accent-dark mb-4">Temp Control's AC repair page</figcaption>
+          <blockquote class="text-brand-dark">
+            <p>
+              Some customers call ready to replace a three-year-old unit because it stopped cooling. If the capacitor died, that's about a $200 repair, and a new capacitor is the whole job.
+            </p>
+          </blockquote>
+          <p class="text-sm text-brand-dark-light mt-4">
+            From what the owner and a senior tech told me on our calls. It comes from real jobs, and it tells a homeowner what to expect before they pick up the phone.
+          </p>
+        </figure>
+      </div>
+
+      <p class="mt-8 max-w-3xl">
+        <a href="https://tempcontrolac.com/ac-repair-nashville/" target="_blank" rel="noopener noreferrer" class="text-brand-primary font-semibold underline underline-offset-4 hover:text-brand-primary-dark">
+          Read the full page on Temp Control's site ↗
+        </a>
+      </p>
+    </div>
+  </section>
+
+  <!-- Your time -->
   <section class="section-padding">
     <div class="container-max">
-      <div class="max-w-4xl mx-auto">
-        <div class="text-center mb-12">
-          <span class="section-label">Why Volt Local</span>
-          <h2 class="section-title">Built for Small Operators</h2>
-        </div>
-
-        <div class="grid md:grid-cols-2 gap-8">
-          <div class="bg-white p-8 rounded-2xl shadow-sm">
-            <div class="w-10 h-10 bg-brand-accent/10 rounded-lg flex items-center justify-center mb-4">
-              <svg class="w-5 h-5 text-brand-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
-              </svg>
-            </div>
-            <h3 class="text-lg mb-2">I Know Local Search</h3>
-            <p class="text-brand-dark-light">I know how local search works for service-area businesses — the site structure, the keyword patterns, the GBP signals that actually drive calls. I learn your specific market, your service area, and your competition so the work is targeted from day one.</p>
-          </div>
-
-          <div class="bg-white p-8 rounded-2xl shadow-sm">
-            <div class="w-10 h-10 bg-brand-accent/10 rounded-lg flex items-center justify-center mb-4">
-              <svg class="w-5 h-5 text-brand-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" />
-              </svg>
-            </div>
-            <h3 class="text-lg mb-2">No Packages. No Upsells.</h3>
-            <p class="text-brand-dark-light">Website build, SEO, GBP management. That's the whole list. I don't tack on social media packages, ad management, or anything else to pad the bill. You know exactly what you're paying for.</p>
-          </div>
-
-          <div class="bg-white p-8 rounded-2xl shadow-sm">
-            <div class="w-10 h-10 bg-brand-accent/10 rounded-lg flex items-center justify-center mb-4">
-              <svg class="w-5 h-5 text-brand-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z" />
-              </svg>
-            </div>
-            <h3 class="text-lg mb-2">Direct Access. No Layers.</h3>
-            <p class="text-brand-dark-light">Volt Local stays small on purpose so every client gets real attention. No account managers, no handoffs, no ticket queues. You reach out, you get a real answer.</p>
-          </div>
-
-          <div class="bg-white p-8 rounded-2xl shadow-sm">
-            <div class="w-10 h-10 bg-brand-accent/10 rounded-lg flex items-center justify-center mb-4">
-              <svg class="w-5 h-5 text-brand-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 11V7a4 4 0 118 0m-4 8v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2z" />
-              </svg>
-            </div>
-            <h3 class="text-lg mb-2">Your Site. Your Code. No Lock-In.</h3>
-            <p class="text-brand-dark-light">Everything I build is yours — the code, the content, the design. No proprietary platforms, no hostage situations. If you move on, you take it all with you.</p>
-          </div>
+      <div class="max-w-3xl">
+        <span class="section-label">Your time</span>
+        <h2 class="section-title">Most of your time goes in up front. After that, very little.</h2>
+        <div class="text-lg text-brand-dark-light space-y-4">
+          <p>
+            A site that sounds like your company has to start with your company. While I build it, we talk through the jobs you do most, what customers get wrong, and what your techs explain on every call. That can be a phone call with you, a call with your best tech, or voice notes from the truck. You review every page before it goes live.
+          </p>
+          <p>
+            After launch, your part is a voice note when something comes up and a quick look at new content. I handle the writing, your Google Business Profile, the tracking, and a plain-English report every month. When you need something, you reach me directly.
+          </p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- CTA Section -->
+  <!-- What's included / what I won't do -->
+  <section class="section-padding bg-surface-alt">
+    <div class="container-max">
+      <div class="max-w-3xl">
+        <span class="section-label">What's included</span>
+        <h2 class="section-title">One price, everything covered.</h2>
+        <p class="section-description mb-8">
+          $1,000 a month. No setup fee, no contract, and the website is yours to keep.
+        </p>
+
+        <dl class="space-y-6">
+          {siteConfig.services.map((service) => (
+            <div>
+              <dt class="font-heading font-bold text-lg text-brand-dark">{service.name}</dt>
+              <dd class="text-brand-dark-light mt-1">{service.description}</dd>
+            </div>
+          ))}
+        </dl>
+
+        <p class="mt-8">
+          <a href={`${base}services/`} class="text-brand-primary font-semibold underline underline-offset-4 hover:text-brand-primary-dark">How each piece works →</a>
+        </p>
+
+        <h3 class="mt-14 mb-4">What I don't do</h3>
+        <div class="text-lg text-brand-dark-light space-y-4">
+          <p>
+            No ads, no social media, no call tracking. Plenty of companies need those. They're not what I do.
+          </p>
+          <p>
+            And some things I won't do at all: stuff keywords into your Business Profile name, build a copy-paste page for every town you drive through, post fake reviews, or fill your site with AI pages that don't say anything. Google calls most of those out in its spam and Business Profile policies, and they tend to work right up until they don't.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
   <section class="section-padding">
     <div class="container-max">
       <div class="cta-section max-w-4xl mx-auto">
-        <h3 class="text-2xl md:text-3xl">Ready to Get Found?</h3>
+        <h3 class="text-2xl md:text-3xl">Let's talk about your company.</h3>
         <p class="text-lg max-w-xl mx-auto">
-          A quick conversation about your business — no pressure, no sales pitch.
+          Twenty minutes, free. We'll look at where you show up today and whether I can help.
         </p>
-        <div class="flex flex-wrap justify-center gap-4">
-          <a href={`${base}contact/`} class="btn btn-primary bg-brand-accent border-brand-accent hover:bg-brand-accent-dark hover:border-brand-accent-dark">
-            Get Started
-          </a>
-          <a href={`${base}services/`} class="btn bg-transparent text-white border-white hover:bg-white hover:text-brand-primary">
-            View Services
-          </a>
-        </div>
+        <a href={bookHref} class="btn btn-primary">
+          Book a free consultation
+        </a>
       </div>
     </div>
   </section>
